@@ -2,7 +2,7 @@
 git commit --amend: vào VIM để thay đổi commit gần nhất
 git commit --amend -m"<message>": thay đổi nhanh chóng message của commit gần nhất
 git restore --staged <file>: chuyển từ staging về working directory
-git reset HEAD~1: reverse commit từ respository về working directory
+git reset HEAD~1: reverse commit mới nhất từ respository về working directory
 2. 
 c.
 vùng working: file1, file2, file3
@@ -17,9 +17,25 @@ vùng repository: file1
 f. vùng working: ko cp
 vùng staging: file2, file3
 vùng repository: file1
-h. vùng working: file2, file3
+h. vùng working: file2, 
+vùng staging: kc
+vùng repository: file1, file3
+i. vùng working: file2, file3
 vùng staging: ko có
 vùng repository: file1
-i. vùng working: file1, file2, file3
+3.
+a. ko file
+b
+vùng working: file1, file2, file3
 vùng staging: ko có
-vùng repository: ko co
+vùng repository: ko có
+c
+vùng working: file2
+vùng staging: ko có
+vùng repository: ko có
+d. vùng working: ko co
+vùng staging: file2
+vùng repository: ko có
+e. vùng working: ko co
+vùng staging: ko có
+vùng repository: file2
